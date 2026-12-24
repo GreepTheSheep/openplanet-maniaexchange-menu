@@ -78,6 +78,7 @@ namespace ManiaExchange
 
     int GetCurrentMapID()
     {
+        Logging::Warn("[Exports::GetCurrentMapID] This method is deprecated, consider using \"GetCurrentMapInfo\" or \"GetCurrentMapInfoAsync\" instead.");
         if (!MX::IsCurrentMapCorrect()) {
             return int(MX::CurrentStatus);
         }
